@@ -252,7 +252,6 @@ const ReactionTimeLab = () => {
             letterSpacing: '-1px',
             lineHeight: 1.15,
             margin: 0,
-            marginBottom: '8px',
           }}
         >
           Reaction Time Lab
@@ -270,7 +269,6 @@ const ReactionTimeLab = () => {
             fontWeight: '400',
             letterSpacing: '0.2px',
             margin: 0,
-            marginBottom: '38px',
           }}
         >
           This lab demonstrates human perception, cognition, and motor speed by timing your responses.
